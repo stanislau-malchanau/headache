@@ -63,7 +63,7 @@ A question, a bug, a charge you did not expect? Write to **7tam.official@gmail.c
 
 [Compared with other apps](compare) · [What the numbers stand on](sources) · [Privacy Policy](privacy) · [Terms of Use](terms)
 
-[Русский](ru/)
+[Deutsch](de/) · [Français](fr/) · [Español](es/) · [Português](pt/) · [Русский](ru/) · [日本語](ja/) · [한국어](ko/) · [简体中文](zh-hans/) · [繁體中文](zh-hant/) · [हिन्दी](hi/) · [বাংলা](bn/) · [العربية](ar/) · [اردو](ur/)
 
 <script type="application/ld+json">
 {
