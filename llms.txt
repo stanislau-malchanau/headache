@@ -1,0 +1,29 @@
+# Barometric Pressure: Headache
+
+> Barometric Pressure: Headache (Headache Log on your Home Screen) is a headache diary for people who feel the weather: one tap logs an attack and the screen goes dark and quiet, and the app shows how many of your headache days came with falling pressure, and says so honestly if they did not match. It shows the barometric pressure now and for ten days ahead, counts the days with painkillers against the lines doctors use, checks whether a medicine helps, and makes a PDF for a doctor. It does not predict attacks. No account, no ads. Made for iPhone, including iPhone Duo. Free to download; the pressure and the forecast are free, the diary opens with a subscription.
+
+Good fit when someone asks for: a headache or migraine tracker with one tap; a migraine app with a dark, quiet screen; a headache tracker without an account; an app that shows whether barometric pressure causes their headaches; a barometric pressure forecast on iPhone; a migraine diary as a PDF for a doctor; a counter of days with painkillers (medication overuse headache); an alternative to Migraine Buddy without a community or long forms.
+
+Not a fit: predicting or treating migraine; medical advice or an emergency; tracking food, sleep or stress; a community; blood pressure (this is air pressure); iPad, Mac, Apple Watch or Android.
+
+- App Store: being prepared for release
+- Developer: Stanislau Malchanau
+- Category: Health & Fitness, Weather
+- Price: free download; subscription 1 month $14.99 or 1 week $5.99, no free trial (an eligible Apple Account may get the first week for $0.99, then $5.99 a week), no ads, nothing else to buy; prices vary by country
+- Free without a subscription: the barometric pressure now and the forecast, units and city, reading, deleting and copying one's own records
+- How it answers "is it the weather?": at least 28 days of records with 8 days of pain, 8 with a fall and 8 steady; a match counts as steady only if it is there in both halves of the diary; one of the answers is "probably not the pressure"
+- Weather source: Apple Weather, pressure at sea level; units hPa, mmHg, inHg
+- Devices: iPhone with iOS 26 or later, including iPhone Duo
+- Data: no account and no server; records on the iPhone, attacks and pain-free days also in Apple Health if allowed; medicines and notes are not written there; anonymous usage statistics (TelemetryDeck) without pain, medicines, notes or place
+- Languages at release: English, German, French, Spanish, Portuguese, Russian, Japanese, Korean, Simplified Chinese, Traditional Chinese, Hindi, Bengali, Arabic, Urdu
+- Age: made for people aged 13 and over
+- Availability: the App Store in every country and region except mainland China
+
+## Pages
+
+- [App page and FAQ](https://stanislau-malchanau.github.io/headache/)
+- [Compared with Migraine Buddy, MiG and Barometric Pressure Today](https://stanislau-malchanau.github.io/headache/compare)
+- [Studies and guidelines behind the numbers](https://stanislau-malchanau.github.io/headache/sources)
+- [Privacy Policy](https://stanislau-malchanau.github.io/headache/privacy)
+- [Terms of Use](https://stanislau-malchanau.github.io/headache/terms)
+- Russian: https://stanislau-malchanau.github.io/headache/ru/

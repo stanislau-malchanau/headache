@@ -1,0 +1,16 @@
+# GitHub Pages settings of the site of Barometric Pressure: Headache (stanislau-malchanau/headache).
+# jekyll-sitemap is built into GitHub Pages: it writes /headache/sitemap.xml with every page,
+# which scripts/geo/indexnow.py and Search Console read (factory/templates/site/README.md, item 5).
+title: "Barometric Pressure: Headache"
+description: "A headache diary for people who feel the weather: one tap logs an attack, the screen goes dark and quiet, and the app shows whether your headache days came with falling pressure. No account, no ads."
+url: "https://stanislau-malchanau.github.io"
+baseurl: "/headache"
+plugins:
+  - jekyll-sitemap
+exclude:
+  - README.md
+# Translations (stage 11: Russian; stage 12: the other twelve). _layouts/default.html writes each page's lang,
+# _includes/head-custom.html the hreflang links of the pages that exist in every language.
+translations:
+  - {dir: ru, lang: ru}
+translated_pages: ["/", "/privacy.html", "/terms.html"]
