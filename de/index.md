@@ -57,7 +57,7 @@ Eine Frage, ein Fehler, eine unerwartete Abbuchung? Schreib an **7tam.official@g
 
 - **Abo:** Verwalte oder kündige es in den iOS-Einstellungen > [dein Name] > „Abonnements“ oder in der App unter „Einstellungen“ > „Abo“. Das Löschen der App kündigt es nicht.
 - **Erstattung:** Darüber entscheidet Apple, unter [reportaproblem.apple.com](https://reportaproblem.apple.com) oder in der App unter „Einstellungen“ > „Abo“.
-- **Bezahlt, aber gesperrt?** Tippe auf der Abo-Seite oder in den Einstellungen auf „Wiederherstellen“, angemeldet mit dem Apple Account, der bezahlt hat. Hilft das nicht, schreib uns.
+- **Bezahlt, aber gesperrt?** Tippe auf der Abo-Seite auf „Wiederherstellen“ oder in den Einstellungen auf „Zurückholen“, angemeldet mit dem Apple Account, der bezahlt hat. Hilft das nicht, schreib uns.
 - **Alte Kopfschmerzen sind nicht aus Apple Health gekommen?** Öffne in der App Health dein Profilbild > „Apps“ > Headache Log, erlaube „Kopfschmerzen“ in beiden Listen und wähle alle Daten, nicht nur die letzten 30 Tage.
 - **Neues iPhone:** Kopfschmerzen und schmerzfreie Tage kommen aus Apple Health zurück, wenn es verbunden ist. Medikamente und Notizen kommen aus einem iPhone-Backup oder aus einer Kopie des Tagebuchs: „Einstellungen“ > „Kopie sichern“, dann auf dem neuen iPhone „Kopie öffnen“.
 - **Kein Luftdruck auf dem Bildschirm?** Die Prognose braucht ab und zu das Internet. Einen Anfall notierst du auch ohne.
