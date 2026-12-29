@@ -1,13 +1,13 @@
 ---
-title: "Barometric Pressure: Headache"
+title: "Barômetro: Diário De Enxaqueca"
 description: "Um diário de dor de cabeça para quem sente o tempo: um toque registra a crise, a tela fica escura e silenciosa, e o app mostra se os seus dias de dor coincidem com quedas de pressão. Sem conta e sem anúncios."
 lang: pt
 last_modified_at: 2026-12-29
 ---
 
-# Barometric Pressure: Headache
+# Barômetro: Diário De Enxaqueca
 
-**Barometric Pressure: Headache (na Tela de Início, “Headache Log”) é um diário de dor de cabeça para quem sente o tempo: um toque registra a crise, a tela fica escura e silenciosa, e o app mostra quantos dos seus dias de dor vieram com queda de pressão, e diz com franqueza se não coincidiram. Ele mostra a pressão atmosférica de agora e dos próximos dez dias, conta os dias com analgésicos, verifica se o seu remédio ajuda e prepara um PDF para o médico. Sem conta e sem anúncios; o diário fica no seu iPhone e, se você permitir, no app Saúde da Apple. Feito para o iPhone, inclusive o iPhone Duo. Baixar é grátis, a pressão e a previsão são grátis, e o diário abre com uma assinatura.**
+**Barômetro: Diário De Enxaqueca (na Tela de Início, “Headache Log”) é um diário de dor de cabeça para quem sente o tempo: um toque registra a crise, a tela fica escura e silenciosa, e o app mostra quantos dos seus dias de dor vieram com queda de pressão, e diz com franqueza se não coincidiram. Ele mostra a pressão atmosférica de agora e dos próximos dez dias, conta os dias com analgésicos, verifica se o seu remédio ajuda e prepara um PDF para o médico. Sem conta e sem anúncios; o diário fica no seu iPhone e, se você permitir, no app Saúde da Apple. Feito para o iPhone, inclusive o iPhone Duo. Baixar é grátis, a pressão e a previsão são grátis, e o diário abre com uma assinatura.**
 
 O app está sendo preparado para a App Store.
 
@@ -70,8 +70,8 @@ Uma pergunta, um erro, uma cobrança inesperada? Escreva para **7tam.official@gm
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Barometric Pressure: Headache",
-  "alternateName": "Headache Log",
+  "name": "Barômetro: Diário De Enxaqueca",
+  "alternateName": ["Headache Log", "Barometric Pressure: Headache"],
   "description": "Um diário de dor de cabeça para quem sente o tempo: um toque registra a crise, a tela fica escura e silenciosa, e o app mostra se os seus dias de dor coincidem com quedas de pressão. Sem conta e sem anúncios.",
   "url": "https://stanislau-malchanau.github.io/headache/pt/",
   "operatingSystem": "iOS 26",

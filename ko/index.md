@@ -1,13 +1,13 @@
 ---
-title: "Barometric Pressure: Headache"
+title: "두통일기: 기압과 편두통 기록"
 description: "날씨가 몸에 와닿는 사람을 위한 두통 일기예요. 한 번 탭하면 발작이 기록되고 화면이 어둡고 조용해지며, 아팠던 날이 기압 하락과 겹쳤는지 보여줘요. 계정도 광고도 없어요."
 lang: ko
 last_modified_at: 2026-12-29
 ---
 
-# Barometric Pressure: Headache
+# 두통일기: 기압과 편두통 기록
 
-**Barometric Pressure: Headache(홈 화면에서는 ‘Headache Log’)는 날씨가 몸에 와닿는 사람을 위한 두통 일기예요. 한 번 탭하면 발작이 기록되고 화면이 어둡고 조용해져요. 아팠던 날 중 며칠이 기압 하락과 겹쳤는지 보여주고, 맞지 않으면 솔직하게 말해줘요. 지금 기압과 앞으로 10일의 예보를 보여주고, 진통제를 먹은 날을 세고, 약이 듣는지 확인하고, 의사에게 줄 PDF를 만들어요. 계정도 광고도 없고, 일기는 iPhone에, 허용하면 Apple ‘건강’ 앱에도 남아요. iPhone을 위해 만들었고 iPhone Duo도 지원해요. 다운로드는 무료, 기압과 예보도 무료, 일기는 구독으로 열려요.**
+**두통일기: 기압과 편두통 기록(홈 화면에서는 ‘Headache Log’)은 날씨가 몸에 와닿는 사람을 위한 두통 일기예요. 한 번 탭하면 발작이 기록되고 화면이 어둡고 조용해져요. 아팠던 날 중 며칠이 기압 하락과 겹쳤는지 보여주고, 맞지 않으면 솔직하게 말해줘요. 지금 기압과 앞으로 10일의 예보를 보여주고, 진통제를 먹은 날을 세고, 약이 듣는지 확인하고, 의사에게 줄 PDF를 만들어요. 계정도 광고도 없고, 일기는 iPhone에, 허용하면 Apple ‘건강’ 앱에도 남아요. iPhone을 위해 만들었고 iPhone Duo도 지원해요. 다운로드는 무료, 기압과 예보도 무료, 일기는 구독으로 열려요.**
 
 App Store 출시를 준비하고 있어요.
 
@@ -70,8 +70,8 @@ App Store 출시를 준비하고 있어요.
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Barometric Pressure: Headache",
-  "alternateName": "Headache Log",
+  "name": "두통일기: 기압과 편두통 기록",
+  "alternateName": ["Headache Log", "Barometric Pressure: Headache"],
   "description": "날씨가 몸에 와닿는 사람을 위한 두통 일기예요. 한 번 탭하면 발작이 기록되고 화면이 어둡고 조용해지며, 아팠던 날이 기압 하락과 겹쳤는지 보여줘요. 계정도 광고도 없어요.",
   "url": "https://stanislau-malchanau.github.io/headache/ko/",
   "operatingSystem": "iOS 26",

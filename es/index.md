@@ -1,13 +1,13 @@
 ---
-title: "Barometric Pressure: Headache"
+title: "Barómetro: Diario De Migraña"
 description: "Un diario de dolor de cabeza para quienes sienten el tiempo: un toque anota la crisis, la pantalla se vuelve oscura y silenciosa, y la app muestra si tus días de dolor coinciden con bajadas de presión. Sin cuenta y sin anuncios."
 lang: es
 last_modified_at: 2026-12-29
 ---
 
-# Barometric Pressure: Headache
+# Barómetro: Diario De Migraña
 
-**Barometric Pressure: Headache (en la pantalla de inicio, “Headache Log”) es un diario de dolor de cabeza para quienes sienten el tiempo: un toque anota la crisis, la pantalla se vuelve oscura y silenciosa, y la app muestra cuántos de tus días de dolor coincidieron con una bajada de presión, y te dice con franqueza si no coincidieron. Muestra la presión atmosférica de ahora y de los próximos diez días, cuenta los días con analgésicos, comprueba si tu medicamento ayuda y prepara un PDF para el médico. Sin cuenta y sin anuncios; el diario se queda en tu iPhone y, si lo permites, en Salud de Apple. Hecha para el iPhone, también para el iPhone Duo. La descarga es gratis, la presión y el pronóstico son gratis, el diario se abre con una suscripción.**
+**Barómetro: Diario De Migraña (en la pantalla de inicio, “Headache Log”) es un diario de dolor de cabeza para quienes sienten el tiempo: un toque anota la crisis, la pantalla se vuelve oscura y silenciosa, y la app muestra cuántos de tus días de dolor coincidieron con una bajada de presión, y te dice con franqueza si no coincidieron. Muestra la presión atmosférica de ahora y de los próximos diez días, cuenta los días con analgésicos, comprueba si tu medicamento ayuda y prepara un PDF para el médico. Sin cuenta y sin anuncios; el diario se queda en tu iPhone y, si lo permites, en Salud de Apple. Hecha para el iPhone, también para el iPhone Duo. La descarga es gratis, la presión y el pronóstico son gratis, el diario se abre con una suscripción.**
 
 La app se está preparando para el App Store.
 
@@ -70,8 +70,8 @@ Para quienes oyen “es por el tiempo” y quieren saber si en su caso es verdad
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Barometric Pressure: Headache",
-  "alternateName": "Headache Log",
+  "name": "Barómetro: Diario De Migraña",
+  "alternateName": ["Headache Log", "Barometric Pressure: Headache"],
   "description": "Un diario de dolor de cabeza para quienes sienten el tiempo: un toque anota la crisis, la pantalla se vuelve oscura y silenciosa, y la app muestra si tus días de dolor coinciden con bajadas de presión. Sin cuenta y sin anuncios.",
   "url": "https://stanislau-malchanau.github.io/headache/es/",
   "operatingSystem": "iOS 26",

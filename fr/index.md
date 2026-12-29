@@ -1,13 +1,13 @@
 ---
-title: "Barometric Pressure: Headache"
+title: "Journal Migraine & Baromètre"
 description: "Un journal des maux de tête pour celles et ceux qui sentent la météo : un geste note la crise, l’écran devient sombre et silencieux, et l’app montre si tes jours de douleur coïncident avec une baisse de pression. Sans compte, sans publicité."
 lang: fr
 last_modified_at: 2026-12-29
 ---
 
-# Barometric Pressure: Headache
+# Journal Migraine & Baromètre
 
-**Barometric Pressure: Headache (« Headache Log » sur l’écran d’accueil) est un journal des maux de tête pour celles et ceux qui sentent la météo : un geste note la crise, l’écran devient sombre et silencieux, et l’app montre combien de tes jours de douleur sont tombés avec une baisse de pression, et le dit franchement si ça ne colle pas. Elle montre la pression atmosphérique maintenant et pour les dix jours à venir, compte les jours avec antidouleurs, vérifie si ton médicament aide et prépare un PDF pour le médecin. Ni compte ni publicité ; le journal reste sur ton iPhone et, si tu l’autorises, dans Santé d’Apple. Faite pour l’iPhone, iPhone Duo compris. Le téléchargement est gratuit, la pression et les prévisions sont gratuites, le journal s’ouvre avec un abonnement.**
+**Journal Migraine & Baromètre (« Headache Log » sur l’écran d’accueil) est un journal des maux de tête pour celles et ceux qui sentent la météo : un geste note la crise, l’écran devient sombre et silencieux, et l’app montre combien de tes jours de douleur sont tombés avec une baisse de pression, et le dit franchement si ça ne colle pas. Elle montre la pression atmosphérique maintenant et pour les dix jours à venir, compte les jours avec antidouleurs, vérifie si ton médicament aide et prépare un PDF pour le médecin. Ni compte ni publicité ; le journal reste sur ton iPhone et, si tu l’autorises, dans Santé d’Apple. Faite pour l’iPhone, iPhone Duo compris. Le téléchargement est gratuit, la pression et les prévisions sont gratuites, le journal s’ouvre avec un abonnement.**
 
 L’app est en préparation pour l’App Store.
 
@@ -70,8 +70,8 @@ Une question, un bug, un débit inattendu ? Écris à **7tam.official@gmail.com
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Barometric Pressure: Headache",
-  "alternateName": "Headache Log",
+  "name": "Journal Migraine & Baromètre",
+  "alternateName": ["Headache Log", "Barometric Pressure: Headache"],
   "description": "Un journal des maux de tête pour celles et ceux qui sentent la météo : un geste note la crise, l’écran devient sombre et silencieux, et l’app montre si tes jours de douleur coïncident avec une baisse de pression. Sans compte, sans publicité.",
   "url": "https://stanislau-malchanau.github.io/headache/fr/",
   "operatingSystem": "iOS 26",

@@ -1,13 +1,13 @@
 ---
-title: "Barometric Pressure: Headache"
+title: "頭痛日記：気圧グラフと片頭痛の記録"
 description: "天気が体にひびく人のための頭痛日記。ワンタップで発作を記録すると画面が暗く静かになり、痛んだ日が気圧の低下と重なっていたかどうかがわかります。アカウントも広告もありません。"
 lang: ja
 last_modified_at: 2026-12-29
 ---
 
-# Barometric Pressure: Headache
+# 頭痛日記：気圧グラフと片頭痛の記録
 
-**Barometric Pressure: Headache（ホーム画面では「Headache Log」）は、天気が体にひびく人のための頭痛日記です。ワンタップで発作を記録すると画面が暗く静かになり、痛んだ日のうち何日が気圧の低下と重なったかを示し、重ならなければ正直にそう伝えます。いまの気圧と10日先までの予報を表示し、鎮痛薬を飲んだ日を数え、薬が効いているかを確かめ、医師に渡すPDFを作ります。アカウントも広告もなく、日記はiPhoneの中に、許可すればAppleの「ヘルスケア」にも残ります。iPhoneのために作られ、iPhone Duoにも対応しています。ダウンロードは無料、気圧と予報も無料で、日記はサブスクリプションで使えます。**
+**頭痛日記：気圧グラフと片頭痛の記録（ホーム画面では「Headache Log」）は、天気が体にひびく人のための頭痛日記です。ワンタップで発作を記録すると画面が暗く静かになり、痛んだ日のうち何日が気圧の低下と重なったかを示し、重ならなければ正直にそう伝えます。いまの気圧と10日先までの予報を表示し、鎮痛薬を飲んだ日を数え、薬が効いているかを確かめ、医師に渡すPDFを作ります。アカウントも広告もなく、日記はiPhoneの中に、許可すればAppleの「ヘルスケア」にも残ります。iPhoneのために作られ、iPhone Duoにも対応しています。ダウンロードは無料、気圧と予報も無料で、日記はサブスクリプションで使えます。**
 
 App Storeでの公開を準備中です。
 
@@ -70,8 +70,8 @@ App Storeでの公開を準備中です。
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Barometric Pressure: Headache",
-  "alternateName": "Headache Log",
+  "name": "頭痛日記：気圧グラフと片頭痛の記録",
+  "alternateName": ["Headache Log", "Barometric Pressure: Headache"],
   "description": "天気が体にひびく人のための頭痛日記。ワンタップで発作を記録すると画面が暗く静かになり、痛んだ日が気圧の低下と重なっていたかどうかがわかります。アカウントも広告もありません。",
   "url": "https://stanislau-malchanau.github.io/headache/ja/",
   "operatingSystem": "iOS 26",

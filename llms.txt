@@ -32,4 +32,16 @@ Not a fit: predicting or treating migraine; medical advice or an emergency; trac
 - [Press kit](https://stanislau-malchanau.github.io/headache/press)
 - [Privacy Policy](https://stanislau-malchanau.github.io/headache/privacy)
 - [Terms of Use](https://stanislau-malchanau.github.io/headache/terms)
-- Russian: https://stanislau-malchanau.github.io/headache/ru/
+- German, App Store name «Kopfschmerz-Tagebuch Luftdruck»: https://stanislau-malchanau.github.io/headache/de/
+- French, App Store name «Journal Migraine & Baromètre»: https://stanislau-malchanau.github.io/headache/fr/
+- Spanish, App Store name «Barómetro: Diario De Migraña»: https://stanislau-malchanau.github.io/headache/es/
+- Portuguese, App Store name «Barômetro: Diário De Enxaqueca»: https://stanislau-malchanau.github.io/headache/pt/
+- Russian, App Store name «Атмосферное Давление: Мигрень»: https://stanislau-malchanau.github.io/headache/ru/
+- Japanese, App Store name «頭痛日記：気圧グラフと片頭痛の記録»: https://stanislau-malchanau.github.io/headache/ja/
+- Korean, App Store name «두통일기: 기압과 편두통 기록»: https://stanislau-malchanau.github.io/headache/ko/
+- Simplified Chinese, App Store name «头痛日记：气压与偏头痛记录»: https://stanislau-malchanau.github.io/headache/zh-hans/
+- Traditional Chinese, App Store name «頭痛日記：氣壓與偏頭痛紀錄»: https://stanislau-malchanau.github.io/headache/zh-hant/
+- Hindi, App Store name «माइग्रेन डायरी: वायुदाब»: https://stanislau-malchanau.github.io/headache/hi/
+- Bengali, App Store name «মাথাব্যথা ডায়েরি: মাইগ্রেন»: https://stanislau-malchanau.github.io/headache/bn/
+- Arabic, App Store name «الضغط الجوي: الصداع النصفي»: https://stanislau-malchanau.github.io/headache/ar/
+- Urdu, App Store name «ہوا کا دباؤ: سر درد ڈائری»: https://stanislau-malchanau.github.io/headache/ur/

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 - Free without a subscription: the barometric pressure now, the forecast for ten days, units and the city, and everything already written: reading, deleting, a copy
 - Devices: iPhone with iOS 26 or later, including iPhone Duo
 - Languages: English, German, French, Spanish, Portuguese, Russian, Japanese, Korean, Simplified and Traditional Chinese, Hindi, Bengali, Arabic, Urdu
-- Store names: Kopfschmerz-Tagebuch Luftdruck (Germany), Journal Migraine & Baromètre (France), Barómetro: Diario De Migraña (Spain, Mexico), Barômetro: Diário De Enxaqueca (Brazil), 頭痛日記：気圧グラフと片頭痛の記録 (Japan), 두통일기: 기압과 편두통 기록 (Korea), 頭痛日記：氣壓與偏頭痛紀錄 (Taiwan), Атмосферное Давление: Мигрень (Russian)
+- Store names: Kopfschmerz-Tagebuch Luftdruck (Germany), Journal Migraine & Baromètre (France), Barómetro: Diario De Migraña (Spain, Mexico), Barômetro: Diário De Enxaqueca (Brazil), 頭痛日記：気圧グラフと片頭痛の記録 (Japan), 두통일기: 기압과 편두통 기록 (Korea), 頭痛日記：氣壓與偏頭痛紀錄 (Taiwan), Атмосферное Давление: Мигрень (Russian), 头痛日记：气压与偏头痛记录 (Simplified Chinese), माइग्रेन डायरी: वायुदाब (Hindi), মাথাব্যথা ডায়েরি: মাইগ্রেন (Bengali), الضغط الجوي: الصداع النصفي (Arabic), ہوا کا دباؤ: سر درد ڈائری (Urdu)
 
 ## Facts
 

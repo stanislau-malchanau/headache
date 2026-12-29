@@ -1,13 +1,13 @@
 ---
-title: "Barometric Pressure: Headache"
+title: "頭痛日記：氣壓與偏頭痛紀錄"
 description: "寫給對天氣敏感的人的頭痛日記：點一下就記下發作，畫面變暗變安靜，App 會告訴你頭痛的日子是否與氣壓下降重疊。不需帳號，沒有廣告。"
 lang: zh-Hant
 last_modified_at: 2026-12-29
 ---
 
-# Barometric Pressure: Headache
+# 頭痛日記：氣壓與偏頭痛紀錄
 
-**Barometric Pressure: Headache（在主畫面上叫「Headache Log」）是寫給對天氣敏感的人的頭痛日記：點一下就記下發作，畫面變暗變安靜，App 會顯示你有多少個頭痛的日子與氣壓下降重疊，不吻合時也會老實告訴你。它顯示現在的氣壓和未來十天的預報，統計服用止痛藥的天數，檢查你的藥是否有效，並產生給醫師的 PDF。沒有帳號，沒有廣告；日記保存在你的 iPhone 上，經你允許也會保存在 Apple「健康」中。為 iPhone 而做，也支援 iPhone Duo。下載免費，氣壓和預報免費，日記需要訂閱。**
+**頭痛日記：氣壓與偏頭痛紀錄（在主畫面上叫「Headache Log」）是寫給對天氣敏感的人的頭痛日記：點一下就記下發作，畫面變暗變安靜，App 會顯示你有多少個頭痛的日子與氣壓下降重疊，不吻合時也會老實告訴你。它顯示現在的氣壓和未來十天的預報，統計服用止痛藥的天數，檢查你的藥是否有效，並產生給醫師的 PDF。沒有帳號，沒有廣告；日記保存在你的 iPhone 上，經你允許也會保存在 Apple「健康」中。為 iPhone 而做，也支援 iPhone Duo。下載免費，氣壓和預報免費，日記需要訂閱。**
 
 App 正在準備上架 App Store。
 
@@ -70,8 +70,8 @@ App 正在準備上架 App Store。
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Barometric Pressure: Headache",
-  "alternateName": "Headache Log",
+  "name": "頭痛日記：氣壓與偏頭痛紀錄",
+  "alternateName": ["Headache Log", "Barometric Pressure: Headache"],
   "description": "寫給對天氣敏感的人的頭痛日記：點一下就記下發作，畫面變暗變安靜，App 會告訴你頭痛的日子是否與氣壓下降重疊。不需帳號，沒有廣告。",
   "url": "https://stanislau-malchanau.github.io/headache/zh-hant/",
   "operatingSystem": "iOS 26",

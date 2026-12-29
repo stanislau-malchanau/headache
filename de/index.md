@@ -1,13 +1,13 @@
 ---
-title: "Barometric Pressure: Headache"
+title: "Kopfschmerz-Tagebuch Luftdruck"
 description: "Ein Kopfschmerztagebuch für alle, die das Wetter spüren: Ein Tipp notiert den Anfall, der Bildschirm wird dunkel und still, und die App zeigt, ob deine Schmerztage mit fallendem Luftdruck zusammenfielen. Ohne Konto, ohne Werbung."
 lang: de
 last_modified_at: 2026-12-29
 ---
 
-# Barometric Pressure: Headache
+# Kopfschmerz-Tagebuch Luftdruck
 
-**Barometric Pressure: Headache (auf dem Home-Bildschirm „Headache Log“) ist ein Kopfschmerztagebuch für alle, die das Wetter spüren: Ein Tipp notiert den Anfall, der Bildschirm wird dunkel und still, und die App zeigt, wie viele deiner Schmerztage mit fallendem Luftdruck zusammenfielen, und sagt ehrlich, wenn es nicht passt. Sie zeigt den Luftdruck jetzt und für die nächsten zehn Tage, zählt die Tage mit Schmerzmitteln, prüft, ob dein Medikament hilft, und macht ein PDF für die Arztpraxis. Kein Konto und keine Werbung; das Tagebuch bleibt auf deinem iPhone und, wenn du es erlaubst, in Apple Health. Gemacht für das iPhone, auch für das iPhone Duo. Der Download ist kostenlos, Luftdruck und Prognose sind kostenlos, das Tagebuch öffnet ein Abo.**
+**Kopfschmerz-Tagebuch Luftdruck (auf dem Home-Bildschirm „Headache Log“) ist ein Kopfschmerztagebuch für alle, die das Wetter spüren: Ein Tipp notiert den Anfall, der Bildschirm wird dunkel und still, und die App zeigt, wie viele deiner Schmerztage mit fallendem Luftdruck zusammenfielen, und sagt ehrlich, wenn es nicht passt. Sie zeigt den Luftdruck jetzt und für die nächsten zehn Tage, zählt die Tage mit Schmerzmitteln, prüft, ob dein Medikament hilft, und macht ein PDF für die Arztpraxis. Kein Konto und keine Werbung; das Tagebuch bleibt auf deinem iPhone und, wenn du es erlaubst, in Apple Health. Gemacht für das iPhone, auch für das iPhone Duo. Der Download ist kostenlos, Luftdruck und Prognose sind kostenlos, das Tagebuch öffnet ein Abo.**
 
 Die App wird gerade für den App Store vorbereitet.
 
@@ -70,8 +70,8 @@ Eine Frage, ein Fehler, eine unerwartete Abbuchung? Schreib an **7tam.official@g
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Barometric Pressure: Headache",
-  "alternateName": "Headache Log",
+  "name": "Kopfschmerz-Tagebuch Luftdruck",
+  "alternateName": ["Headache Log", "Barometric Pressure: Headache"],
   "description": "Ein Kopfschmerztagebuch für alle, die das Wetter spüren: Ein Tipp notiert den Anfall, der Bildschirm wird dunkel und still, und die App zeigt, ob deine Schmerztage mit fallendem Luftdruck zusammenfielen. Ohne Konto, ohne Werbung.",
   "url": "https://stanislau-malchanau.github.io/headache/de/",
   "operatingSystem": "iOS 26",
