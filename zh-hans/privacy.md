@@ -78,7 +78,7 @@ lang: zh-Hans
 
 ## 10. Game Center
 
-如果你已登录 Game Center，坚持记日记所获的成就会以你的 Game Center 账户报告给 Apple 的 Game Center，并按 Apple 的隐私政策（https://www.apple.com/legal/privacy/ ）处理。成就只说明日子已填写，绝不说明那些日子是否头痛。与你共享 Game Center 的朋友可能会看到你在使用本 App；你可以在 iOS“设置” > Game Center 中控制。我们不会收到你的 Game Center 身份信息。
+只有当你在“成就”页面打开“在 Game Center 中显示”之后，本 App 才会连接 Game Center；在此之前开关是关闭的，而且每台 iPhone 各自独立。打开后，本 App 会以你的 Game Center 账户告知 Apple 的 Game Center 你已获得哪些成就。成就只说明已记录了一定数量的天或周，绝不说明那些日子是否头痛；确切的天数以及距离下一个成就的进度都不会发送。Apple 按其隐私政策（https://www.apple.com/legal/privacy/ ）处理这些信息。Game Center 里的朋友可能会看到你在使用本 App 以及你获得的成就；谁能看到，可以在 iOS“设置” > Game Center 中控制。关闭开关或使用“全部抹掉”后，本 App 会从 Game Center 移除自己的成就；如果没有网络，则在下次打开时移除。我们不会收到你的 Game Center 身份信息。
 
 ## 11. 本 App 不做的事
 

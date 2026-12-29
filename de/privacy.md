@@ -78,7 +78,7 @@ Unabhängig davon: Teilst du in den iOS-Einstellungen > „Datenschutz & Sicherh
 
 ## 10. Game Center
 
-Bist du bei Game Center angemeldet, werden Auszeichnungen für das Führen des Tagebuchs unter deinem Game Center-Account an Apples Game Center gemeldet und nach der Datenschutzrichtlinie von Apple behandelt (https://www.apple.com/legal/privacy/). Eine Auszeichnung sagt nur, dass Tage ausgefüllt wurden, nie, ob es Tage mit Schmerz waren. Freunde, mit denen du Game Center teilst, können sehen, dass du die App benutzt; das steuerst du in den iOS-Einstellungen > Game Center. Wir erhalten deine Game Center-Identität nicht.
+Die App spricht Game Center erst an, wenn du auf der Seite „Erfolge“ den Schalter „In Game Center zeigen“ einschaltest; bis dahin ist er aus, und auf jedem iPhone gilt er für sich. Ist er an, teilt die App Apples Game Center unter deinem Game Center-Account mit, welche Erfolge du hast. Ein Erfolg sagt, dass eine bestimmte Zahl von Tagen oder Wochen ausgefüllt ist, nie, ob es Tage mit Schmerz waren; die genaue Zahl der Tage und dein Weg zum nächsten Erfolg werden nicht gesendet. Apple behandelt das nach seiner Datenschutzrichtlinie (https://www.apple.com/legal/privacy/). Freunde in Game Center können sehen, dass du die App benutzt und welche Erfolge du hast; wer sie sieht, steuerst du in den iOS-Einstellungen > Game Center. Schaltest du den Schalter aus oder wählst „Alles löschen“, entfernt die App ihre Erfolge aus Game Center; ohne Verbindung holt sie das beim nächsten Öffnen nach. Wir erhalten deine Game Center-Identität nicht.
 
 ## 11. Was die App nicht tut
 

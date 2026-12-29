@@ -78,7 +78,7 @@ Um sinal nunca contém quando ou com que força a sua cabeça doeu, quantas cris
 
 ## 10. Game Center
 
-Se você estiver com sessão iniciada no Game Center, as conquistas por manter o diário são informadas ao Game Center da Apple na sua conta do Game Center e tratadas segundo a política de privacidade da Apple (https://www.apple.com/legal/privacy/). Uma conquista diz apenas que dias foram preenchidos, nunca se foram dias com dor. Amigos com quem você compartilha o Game Center podem ver que você usa o App; isso é controlado em Ajustes do iOS > Game Center. Não recebemos a sua identidade do Game Center.
+O App só contata o Game Center depois que você ativa “Mostrar no Game Center” na página “Conquistas”; até lá a opção fica desativada, e ela é separada em cada iPhone. Com ela ativada, o App informa ao Game Center da Apple, na sua conta do Game Center, quais conquistas você tem. Uma conquista diz que certo número de dias ou semanas foi registrado, nunca se foram dias com dor; o número exato de dias e o seu avanço até a próxima conquista não são enviados. A Apple trata isso segundo a política de privacidade dela (https://www.apple.com/legal/privacy/). Amigos no Game Center podem ver que você usa o App e quais conquistas você tem; quem as vê é controlado em Ajustes do iOS > Game Center. Se você desativar a opção ou usar “Apagar tudo”, o App remove as conquistas dele do Game Center; sem conexão, faz isso na próxima vez que for aberto. Não recebemos a sua identidade do Game Center.
 
 ## 11. O que o App não faz
 

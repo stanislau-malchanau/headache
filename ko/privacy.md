@@ -78,7 +78,7 @@ iCloud에 로그인한 경우 앱은 Apple의 CloudKit을 통해 사용자 자�
 
 ## 10. Game Center
 
-Game Center에 로그인한 경우 일기를 쓴 것에 대한 목표 달성이 사용자의 Game Center 계정으로 Apple의 Game Center에 보고되며 Apple의 개인정보 처리방침(https://www.apple.com/legal/privacy/ )에 따라 처리됩니다. 목표 달성은 날을 채웠다는 것만 말하고 아픈 날이었는지는 말하지 않습니다. Game Center를 공유하는 친구는 사용자가 앱을 쓴다는 것을 볼 수 있으며, iOS 설정 > Game Center에서 조절할 수 있습니다. 저희는 사용자의 Game Center 신원을 받지 않습니다.
+앱은 ‘도전 과제’ 페이지에서 ‘Game Center에 표시’를 켠 뒤에만 Game Center에 연결합니다. 그전까지 스위치는 꺼져 있으며 iPhone마다 따로 설정됩니다. 스위치를 켜면 어떤 도전 과제를 달성했는지가 사용자의 Game Center 계정으로 Apple의 Game Center에 전달됩니다. 도전 과제는 일정한 수의 날이나 주를 기록했다는 것만 말하고 아픈 날이었는지는 말하지 않습니다. 정확한 날 수와 다음 도전 과제까지의 진행 상황은 전송되지 않습니다. Apple은 이를 Apple의 개인정보 처리방침(https://www.apple.com/legal/privacy/ )에 따라 처리합니다. Game Center 친구는 사용자가 앱을 쓴다는 것과 달성한 도전 과제를 볼 수 있으며, 누가 볼 수 있는지는 iOS 설정 > Game Center에서 조절할 수 있습니다. 스위치를 끄거나 ‘모두 지우기’를 사용하면 앱은 자신의 도전 과제를 Game Center에서 삭제하며, 연결이 없으면 다음에 앱을 열 때 삭제합니다. 저희는 사용자의 Game Center 신원을 받지 않습니다.
 
 ## 11. 앱이 하지 않는 것
 

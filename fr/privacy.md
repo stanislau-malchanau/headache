@@ -78,7 +78,7 @@ Par ailleurs, si vous choisissez de partager des données d’analyse avec les d
 
 ## 10. Game Center
 
-Si vous êtes connecté à Game Center, les récompenses pour la tenue du journal sont transmises à Game Center d’Apple sous votre compte Game Center et traitées selon la politique de confidentialité d’Apple (https://www.apple.com/legal/privacy/). Une récompense dit seulement que des jours ont été remplis, jamais si c’étaient des jours de douleur. Les amis avec qui vous partagez Game Center peuvent voir que vous utilisez l’App ; cela se règle dans Réglages iOS > Game Center. Nous ne recevons pas votre identité Game Center.
+L’App ne contacte Game Center qu’après que vous avez activé « Afficher dans Game Center » sur la page « Succès » ; jusque-là l’interrupteur est désactivé, et il est propre à chaque iPhone. Une fois activé, l’App indique à Game Center d’Apple, sous votre compte Game Center, quels succès vous avez. Un succès dit qu’un certain nombre de jours ou de semaines sont remplis, jamais si c’étaient des jours de douleur ; le nombre exact de jours et votre progression vers le succès suivant ne sont pas envoyés. Apple traite ces données selon sa politique de confidentialité (https://www.apple.com/legal/privacy/). Vos amis dans Game Center peuvent voir que vous utilisez l’App et quels succès vous avez ; vous choisissez qui les voit dans Réglages iOS > Game Center. Si vous désactivez l’interrupteur ou utilisez « Tout effacer », l’App retire ses succès de Game Center ; sans connexion, elle le fait à la prochaine ouverture. Nous ne recevons pas votre identité Game Center.
 
 ## 11. Ce que l’App ne fait pas
 

@@ -132,10 +132,13 @@ Improvements, Apple may give us aggregated, anonymous usage statistics and crash
 
 ## 10. Game Center
 
-If you are signed in to Game Center, awards for keeping the diary are reported to Apple's Game Center under your
-Game Center account and handled under Apple's Privacy Policy (https://www.apple.com/legal/privacy/). An award says
-only that days were filled in, never whether they were days with pain. Friends you share Game Center with may see that you use
-the App; you control this in iOS Settings > Game Center. We do not receive your Game Center identity.
+The App contacts Game Center only after you turn on "Show in Game Center" on its Achievements page; the switch is off until you do and is
+separate on each iPhone. Once it is on, the App tells Apple's Game Center, under your Game Center account, which achievements you have. An
+achievement says that a certain number of days or weeks is filled in, never whether those were days with pain; the exact number of days and
+your progress towards the next achievement are not sent. Apple handles this under its Privacy Policy (https://www.apple.com/legal/privacy/).
+Friends in Game Center may see that you use the App and which achievements you have; you control who sees them in iOS Settings > Game
+Center. When you turn the switch off or use "Erase everything", the App removes its achievements from Game Center; without a connection, it
+does so the next time you open it. We do not receive your Game Center identity.
 
 ## 11. What the App does not do
 

@@ -78,7 +78,7 @@ Aparte, si eliges compartir análisis con los desarrolladores en Ajustes de iOS 
 
 ## 10. Game Center
 
-Si iniciaste sesión en Game Center, los logros por llevar el diario se comunican a Game Center de Apple con tu cuenta de Game Center y se tratan según la política de privacidad de Apple (https://www.apple.com/legal/privacy/). Un logro solo dice que se completaron días, nunca si fueron días con dolor. Los amigos con quienes compartes Game Center pueden ver que usas la App; eso lo controlas en Ajustes de iOS > Game Center. No recibimos tu identidad de Game Center.
+La App solo contacta con Game Center después de que actives «Mostrar en Game Center» en la página «Logros»; hasta entonces el interruptor está apagado, y es independiente en cada iPhone. Cuando está activado, la App indica a Game Center de Apple, con tu cuenta de Game Center, qué logros tienes. Un logro dice que hay cierto número de días o semanas registrados, nunca si fueron días con dolor; el número exacto de días y tu avance hacia el siguiente logro no se envían. Apple lo trata según su política de privacidad (https://www.apple.com/legal/privacy/). Tus amistades en Game Center pueden ver que usas la App y qué logros tienes; quién los ve lo controlas en Ajustes de iOS > Game Center. Si apagas el interruptor o usas «Borrar todo», la App retira sus logros de Game Center; sin conexión, lo hace la próxima vez que la abras. No recibimos tu identidad de Game Center.
 
 ## 11. Lo que la App no hace
 
