@@ -7,7 +7,7 @@ lang: pt
 
 *Esta é uma tradução. Se ela divergir da [versão em inglês](../privacy), prevalece a versão em inglês.*
 
-Em vigor desde: 2026-12-28
+Em vigor desde: 2026-12-29
 
 Esta política explica como o Barometric Pressure: Headache (na sua Tela de Início, “Headache Log”; o “App”), criado por Stanislau Malchanau (“nós”), trata as suas informações. Em resumo: **suas dores de cabeça, remédios e notas ficam no seu iPhone e, se você permitir, suas dores de cabeça e seus dias sem dor também ficam no app Saúde da Apple. O App não tem conta e não temos nenhum servidor para ele, então nada disso chega até nós. O serviço de tempo da Apple recebe um lugar arredondado, com precisão de cerca de 10 km (6 milhas), e nada sobre você. Dados de saúde nunca são usados para publicidade ou análise e nunca são vendidos.**
 
@@ -44,7 +44,7 @@ A pressão vem do Apple Weather. Para obtê-la, o App e os widgets dele enviam �
 
 ## 4. Notificações, widgets e Atividades ao Vivo
 
-O aviso de que a pressão vai cair é programado no seu iPhone a partir da previsão, e só se você permitir notificações. Os widgets são desenhados com dados do aparelho. Uma Atividade ao Vivo pode mostrar que há uma crise em andamento e desde quando; você pode desativar as Atividades ao Vivo do App nos ajustes do iOS. Nada disso passa por um servidor nosso. Um widget, um aviso ou uma Atividade ao Vivo na Tela Bloqueada pode ser visto por quem está perto do seu telefone.
+O App pode programar no seu iPhone três tipos de aviso, e só se você permitir notificações: que a pressão vai cair (a partir da previsão), à noite, se o dia ainda estiver vazio no diário, e antes da primeira cobrança de uma assinatura pelo preço cheio. Um botão abaixo do aviso da noite grava sua resposta no diário, como se você tivesse respondido no App. O que você pede à Siri é processado pela Apple, segundo a política de privacidade dela. Os widgets são desenhados com dados do aparelho. Uma Atividade ao Vivo pode mostrar que há uma crise em andamento e desde quando; você pode desativar as Atividades ao Vivo do App nos ajustes do iOS. Nada disso passa por um servidor nosso. Um widget, um aviso ou uma Atividade ao Vivo na Tela Bloqueada pode ser visto por quem está perto do seu telefone.
 
 ## 5. iCloud
 

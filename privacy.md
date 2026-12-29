@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Barometric Pressure: Headache Privacy Policy
 
-Effective date: 2026-12-28
+Effective date: 2026-12-29
 
 This policy explains how Barometric Pressure: Headache (shown as "Headache Log" on your Home Screen, the "App"),
 made by Stanislau Malchanau ("we", "us"), handles your information. Short version: **your headaches, medicines and
@@ -64,8 +64,11 @@ Apple describes how it treats such requests at https://www.apple.com/legal/priva
 
 ## 4. Notifications, widgets and Live Activities
 
-A notice that the pressure is about to fall is planned on your iPhone from the forecast, and only if you allow
-notifications. Widgets are drawn from data on your device. A Live Activity can show that an attack is going on and
+The App may plan three kinds of notices on your iPhone, and only if you allow notifications: that the pressure is
+about to fall (from the forecast), in the evening, when that day is still empty in the diary, and before the full
+price of a subscription is charged for the first time. A button under the evening notice writes your answer into the
+diary, just as if you had answered in the App. What you ask Siri is handled by Apple under its own Privacy Policy.
+Widgets are drawn from data on your device. A Live Activity can show that an attack is going on and
 since when; you can switch Live Activities off for the App in iOS Settings. None of this passes through a server
 of ours. A widget, a notice or a Live Activity on the Lock Screen can be seen by people near your phone.
 

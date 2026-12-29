@@ -7,7 +7,7 @@ lang: es
 
 *Esta es una traducción. Si difiere de la [versión en inglés](../privacy), prevalece la versión en inglés.*
 
-Fecha de entrada en vigor: 2026-12-28
+Fecha de entrada en vigor: 2026-12-29
 
 Esta política explica cómo Barometric Pressure: Headache (en tu pantalla de inicio, “Headache Log”; la “App”), creada por Stanislau Malchanau (“nosotros”), trata tu información. En resumen: **tus dolores de cabeza, medicamentos y notas se quedan en tu iPhone y, si lo permites, tus dolores de cabeza y tus días sin dolor también se guardan en Salud de Apple. La App no tiene cuentas y no tenemos ningún servidor para ella, así que nada de esto nos llega. El servicio del tiempo de Apple recibe un lugar redondeado, con una precisión de unos 10 km (6 millas), y nada sobre ti. Los datos de salud nunca se usan para publicidad ni análisis y nunca se venden.**
 
@@ -44,7 +44,7 @@ La presión viene de Apple Weather. Para obtenerla, la App y sus widgets envían
 
 ## 4. Notificaciones, widgets y actividades en vivo
 
-El aviso de que la presión va a bajar se programa en tu iPhone a partir del pronóstico, y solo si permites las notificaciones. Los widgets se dibujan con datos del dispositivo. Una actividad en vivo puede mostrar que hay una crisis en curso y desde cuándo; puedes desactivar las actividades en vivo de la App en los ajustes de iOS. Nada de esto pasa por un servidor nuestro. Las personas cercanas a tu teléfono pueden ver un widget, un aviso o una actividad en vivo en la pantalla bloqueada.
+La App puede programar en tu iPhone tres tipos de avisos, y solo si permites las notificaciones: que la presión va a bajar (a partir del pronóstico), por la noche, si el día sigue vacío en el diario, y antes del primer cobro de una suscripción a precio completo. Un botón bajo el aviso de la noche escribe tu respuesta en el diario, como si hubieras respondido en la App. Lo que le pides a Siri lo procesa Apple según su propia política de privacidad. Los widgets se dibujan con datos del dispositivo. Una actividad en vivo puede mostrar que hay una crisis en curso y desde cuándo; puedes desactivar las actividades en vivo de la App en los ajustes de iOS. Nada de esto pasa por un servidor nuestro. Las personas cercanas a tu teléfono pueden ver un widget, un aviso o una actividad en vivo en la pantalla bloqueada.
 
 ## 5. iCloud
 

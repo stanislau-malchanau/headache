@@ -7,7 +7,7 @@ lang: fr
 
 *Ceci est une traduction. En cas de divergence avec la [version anglaise](../privacy), la version anglaise prévaut.*
 
-Date d’entrée en vigueur : 2026-12-28
+Date d’entrée en vigueur : 2026-12-29
 
 Cette politique explique comment Barometric Pressure: Headache (« Headache Log » sur votre écran d’accueil, l’« App »), créée par Stanislau Malchanau (« nous »), traite vos informations. En bref : **vos maux de tête, vos médicaments et vos notes restent sur votre iPhone et, si vous l’autorisez, vos maux de tête et vos jours sans douleur sont aussi gardés dans Santé d’Apple. L’App n’a pas de compte et nous n’avons pas de serveur pour elle, donc rien de tout cela ne nous parvient. Le service météo d’Apple reçoit un lieu arrondi, à environ 10 km (6 miles) près, et rien sur vous. Les données de santé ne servent jamais à la publicité ni à l’analyse et ne sont jamais vendues.**
 
@@ -44,7 +44,7 @@ La pression vient d’Apple Weather. Pour l’obtenir, l’App et ses widgets en
 
 ## 4. Notifications, widgets et activités en direct
 
-L’annonce d’une baisse de pression est planifiée sur votre iPhone d’après les prévisions, et seulement si vous autorisez les notifications. Les widgets sont dessinés à partir des données de l’appareil. Une activité en direct peut montrer qu’une crise est en cours et depuis quand ; vous pouvez désactiver les activités en direct de l’App dans les réglages d’iOS. Rien de tout cela ne passe par un serveur à nous. Un widget, une notification ou une activité en direct sur l’écran verrouillé peut être vu par les personnes près de votre téléphone.
+L’App peut planifier sur votre iPhone trois sortes de notifications, et seulement si vous les autorisez : une baisse de pression qui approche (d’après les prévisions), le soir, quand la journée est encore vide dans le journal, et avant le premier prélèvement au prix plein d’un abonnement. Un bouton sous la notification du soir inscrit votre réponse dans le journal, comme si vous aviez répondu dans l’App. Une demande faite à Siri est traitée par Apple selon sa propre politique de confidentialité. Les widgets sont dessinés à partir des données de l’appareil. Une activité en direct peut montrer qu’une crise est en cours et depuis quand ; vous pouvez désactiver les activités en direct de l’App dans les réglages d’iOS. Rien de tout cela ne passe par un serveur à nous. Un widget, une notification ou une activité en direct sur l’écran verrouillé peut être vu par les personnes près de votre téléphone.
 
 ## 5. iCloud
 

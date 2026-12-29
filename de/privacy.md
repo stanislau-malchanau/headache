@@ -7,7 +7,7 @@ lang: de
 
 *Dies ist eine Übersetzung. Weicht sie von der [englischen Fassung](../privacy) ab, ist die englische Fassung maßgeblich.*
 
-Gültig ab: 2026-12-28
+Gültig ab: 2026-12-29
 
 Diese Erklärung beschreibt, wie Barometric Pressure: Headache (auf deinem Home-Bildschirm „Headache Log“, die „App“), entwickelt von Stanislau Malchanau („wir“, „uns“), mit deinen Daten umgeht. Kurz gesagt: **Deine Kopfschmerzen, Medikamente und Notizen bleiben auf deinem iPhone, und wenn du es erlaubst, stehen deine Kopfschmerzen und schmerzfreien Tage auch in Apple Health. Die App hat kein Konto, und wir haben keinen Server für sie, deshalb erreicht uns nichts davon. Der Wetterdienst von Apple erhält einen gerundeten Ort, auf etwa 10 km (6 Meilen) genau, und nichts über dich. Gesundheitsdaten werden nie für Werbung oder Analysen benutzt und nie verkauft.**
 
@@ -44,7 +44,7 @@ Der Luftdruck kommt von Apple Weather. Dafür schicken die App und ihre Widgets 
 
 ## 4. Mitteilungen, Widgets und Live-Aktivitäten
 
-Eine Mitteilung, dass der Luftdruck bald fällt, wird auf deinem iPhone aus der Prognose geplant, und nur, wenn du Mitteilungen erlaubst. Widgets werden aus Daten auf dem Gerät gezeichnet. Eine Live-Aktivität kann zeigen, dass ein Anfall läuft und seit wann; du kannst Live-Aktivitäten für die App in den iOS-Einstellungen ausschalten. Nichts davon läuft über einen Server von uns. Ein Widget, eine Mitteilung oder eine Live-Aktivität auf dem Sperrbildschirm können Menschen in der Nähe deines Telefons sehen.
+Die App kann auf deinem iPhone drei Arten von Mitteilungen planen, und nur, wenn du Mitteilungen erlaubst: dass der Luftdruck bald fällt (aus der Prognose), abends, wenn der Tag im Tagebuch noch leer ist, und bevor ein Abo zum ersten Mal zum vollen Preis abgerechnet wird. Eine Taste unter der abendlichen Mitteilung schreibt deine Antwort ins Tagebuch, so als hättest du in der App geantwortet. Eine Anfrage an Siri verarbeitet Apple nach der eigenen Datenschutzrichtlinie. Widgets werden aus Daten auf dem Gerät gezeichnet. Eine Live-Aktivität kann zeigen, dass ein Anfall läuft und seit wann; du kannst Live-Aktivitäten für die App in den iOS-Einstellungen ausschalten. Nichts davon läuft über einen Server von uns. Ein Widget, eine Mitteilung oder eine Live-Aktivität auf dem Sperrbildschirm können Menschen in der Nähe deines Telefons sehen.
 
 ## 5. iCloud
 
