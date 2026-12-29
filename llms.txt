@@ -24,6 +24,12 @@ Not a fit: predicting or treating migraine; medical advice or an emergency; trac
 - [App page and FAQ](https://stanislau-malchanau.github.io/headache/)
 - [Compared with Migraine Buddy, MiG and Barometric Pressure Today](https://stanislau-malchanau.github.io/headache/compare)
 - [Studies and guidelines behind the numbers](https://stanislau-malchanau.github.io/headache/sources)
+- [Does barometric pressure cause my headaches? How to check](https://stanislau-malchanau.github.io/headache/does-barometric-pressure-cause-my-headaches)
+- [How to log a headache in one tap, in the dark](https://stanislau-malchanau.github.io/headache/log-a-headache-in-one-tap)
+- [A migraine diary your doctor can read, as a PDF](https://stanislau-malchanau.github.io/headache/migraine-diary-pdf-for-your-doctor)
+- [How many days of painkillers are too many for headaches?](https://stanislau-malchanau.github.io/headache/how-many-painkiller-days-are-too-many)
+- [A headache tracker without an account or ads](https://stanislau-malchanau.github.io/headache/headache-tracker-without-account)
+- [Press kit](https://stanislau-malchanau.github.io/headache/press)
 - [Privacy Policy](https://stanislau-malchanau.github.io/headache/privacy)
 - [Terms of Use](https://stanislau-malchanau.github.io/headache/terms)
 - Russian: https://stanislau-malchanau.github.io/headache/ru/

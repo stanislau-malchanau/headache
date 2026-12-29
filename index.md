@@ -1,7 +1,7 @@
 ---
 title: "Barometric Pressure: Headache"
 description: "A headache diary for people who feel the weather: one tap logs an attack, the screen goes dark and quiet, and the app shows whether your headache days came with falling pressure. No account, no ads."
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Barometric Pressure: Headache
@@ -61,7 +61,15 @@ A question, a bug, a charge you did not expect? Write to **7tam.official@gmail.c
 - **New iPhone:** headaches and pain-free days come back from Apple Health if it is connected. Medicines and notes come back from an iPhone backup or from a copy of the diary: Settings > save a copy, then open it on the new phone.
 - **No pressure on the screen?** The forecast needs the internet from time to time. Logging an attack works without it.
 
-[Compared with other apps](compare) · [What the numbers stand on](sources) · [Privacy Policy](privacy) · [Terms of Use](terms)
+## Read more
+
+- [Does barometric pressure cause my headaches? How to check](does-barometric-pressure-cause-my-headaches)
+- [How to log a headache in one tap, in the dark](log-a-headache-in-one-tap)
+- [A migraine diary your doctor can read, as a PDF](migraine-diary-pdf-for-your-doctor)
+- [How many days of painkillers are too many?](how-many-painkiller-days-are-too-many)
+- [A headache tracker without an account or ads](headache-tracker-without-account)
+
+[Compared with other apps](compare) · [What the numbers stand on](sources) · [Press kit](press) · [Privacy Policy](privacy) · [Terms of Use](terms)
 
 [Deutsch](de/) · [Français](fr/) · [Español](es/) · [Português](pt/) · [Русский](ru/) · [日本語](ja/) · [한국어](ko/) · [简体中文](zh-hans/) · [繁體中文](zh-hant/) · [हिन्दी](hi/) · [বাংলা](bn/) · [العربية](ar/) · [اردو](ur/)
 
